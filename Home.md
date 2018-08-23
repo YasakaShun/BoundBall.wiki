@@ -1,35 +1,8 @@
-# Welcome to the BoundBall wiki!
+# Home
 
-## あいうえお
-https://github.com/YasakaShun/BoundBall/wiki/Etsuko  
-[Etsuko](./Etsuko)
+## リンク
 
-強調表示`ここだけ`強調
+[やることリスト](./Todoリスト)  
+[Etsuko](./Etsuko)  
+[Markdown 記法](./Markdown記法)  
 
-```
-丸ごと強調
-するよ
-すごいね！
-```
-
-```yaml
-Yaml扱いだよ
-Kind:
-  _label: 種類
-```
-
-
-## かきくけこ
-
-|A|B|
-|:--:|:--:|
-|a|b|
-
-あああ  
-いいい
-
-あああ<BR>いいい
-
-あああ
-
-いいい
