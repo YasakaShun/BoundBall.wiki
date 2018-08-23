@@ -1,6 +1,8 @@
 # Welcome to the BoundBall wiki!
 
 ## あいうえお
+https://github.com/YasakaShun/BoundBall/wiki/Etsuko  
+[Etsuko](./Etsuko)
 
 強調表示`ここだけ`強調
 
